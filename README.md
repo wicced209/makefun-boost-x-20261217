@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/boost-x-daily-20261216-2000.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261216-2000/wicced209/makefun-boost-x-20261217/rank.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000/leaderboard)
+[![reward](https://make.fun/badge/boost-x-daily-20261216-2000/wicced209/makefun-boost-x-20261217/reward.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000)
+
 # make.fun Boost X entry — Jesse AI
 
 Created 2026-12-17 for the make.fun Boost bounty
